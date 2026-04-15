@@ -1,0 +1,349 @@
+/* GENERAL */
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  background: #007BFF;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: yellow;
+}
+
+/* NAV */
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+nav ul li a:hover {
+  color: yellow;
+  border-bottom: 2px solid yellow;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+  display: none;
+  font-size: 20px;
+}
+
+/* HERO */
+.hero {
+  background: url("https://picsum.photos/1200/500") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: yellow;
+  cursor: pointer;
+}
+
+/* SERVICES */
+.services {
+  text-align: center;
+  padding: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  margin: 15px;
+  padding: 15px;
+  width: 250px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* HOVER CARD */
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* ABOUT */
+.about {
+  padding: 40px;
+  background: #eee;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: #007BFF;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+/* ABOUT HERO */
+.about-hero {
+  background: url("https://picsum.photos/1200/400?tech") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* ABOUT CONTENT */
+.about-content {
+  padding: 40px;
+  text-align: center;
+}
+
+/* MISSION */
+.mission {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f4f4f4;
+}
+
+.box {
+  margin: 20px;
+  padding: 20px;
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+/* TEAM */
+.team {
+  text-align: center;
+  padding: 40px;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.member {
+  margin: 15px;
+  padding: 15px;
+}
+
+.member img {
+  border-radius: 50%;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .mission {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* SERVICES HERO */
+.services-hero {
+  background: url("https://picsum.photos/1200/400?technology") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* SERVICES GRID */
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* SERVICE CARD */
+.service-card {
+  width: 250px;
+  margin: 15px;
+  padding: 15px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.service-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* HOVER EFFECT */
+.service-card:hover {
+  transform: scale(1.05);
+}
+
+/* GALLERY HERO */
+.gallery-hero {
+  background: url("https://picsum.photos/1200/400?office") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* GRID LAYOUT */
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 40px;
+}
+
+/* IMAGE STYLE */
+.gallery-item img {
+  width: 100%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+/* BLOG HERO */
+.blog-hero {
+  background: url("https://picsum.photos/1200/400?coding") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* BLOG GRID */
+.blog-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* BLOG CARD */
+.blog-card {
+  width: 250px;
+  margin: 15px;
+  padding: 15px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.blog-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* HOVER */
+.blog-card:hover {
+  transform: scale(1.05);
+}
+
+/* Report Section Only */
+.about {
+  max-width: 1000px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.about h2 {
+  font-size: 36px;
+  color: #0a2540;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.about p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about ul {
+  margin: 20px 0;
+  padding-left: 25px;
+}
+
+.about ul li {
+  font-size: 17px;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.about:hover {
+  transform: translateY(-3px);
+  transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .about {
+    margin: 30px 20px;
+    padding: 25px;
+  }
+
+  .about h2 {
+    font-size: 28px;
+  }
+
+  .about p,
+  .about ul li {
+    font-size: 16px;
+  }
+}
